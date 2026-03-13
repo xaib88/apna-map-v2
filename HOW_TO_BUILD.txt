@@ -1,0 +1,70 @@
+============================================================
+  APNA MAP — OFFLINE ANDROID APK BUILD GUIDE
+============================================================
+
+All map data is BUNDLED inside this project.
+The app works 100% OFFLINE — no internet needed.
+(Google Satellite tiles need internet, but all
+ Murabba/Killa layers work completely offline.)
+
+------------------------------------------------------------
+STEP 1 — Install Android Studio (one time only)
+------------------------------------------------------------
+Download from: https://developer.android.com/studio
+Install it normally. It includes JDK automatically.
+
+------------------------------------------------------------
+STEP 2 — Open this project in Android Studio
+------------------------------------------------------------
+1. Open Android Studio
+2. Click "Open" (NOT "New Project")
+3. Browse to THIS folder (ApnaMap)
+4. Click OK — wait for Gradle sync (2-5 min first time)
+
+------------------------------------------------------------
+STEP 3 — Build the APK
+------------------------------------------------------------
+In Android Studio menu:
+  Build → Build Bundle(s) / APK(s) → Build APK(s)
+
+Wait ~2 minutes. When done, click "locate" in the
+popup notification at the bottom right.
+
+Your APK is at:
+  app/build/outputs/apk/debug/app-debug.apk
+
+------------------------------------------------------------
+STEP 4 — Install on your phone
+------------------------------------------------------------
+Option A (USB):
+  Connect phone → copy APK to phone → tap to install
+
+Option B (WhatsApp):
+  Send APK file to yourself on WhatsApp → tap to install
+
+Option C (Google Drive):
+  Upload APK to Drive → open on phone → download → install
+
+On your phone you may need to enable:
+  Settings → Security → Install Unknown Apps → Allow
+
+------------------------------------------------------------
+APP INFO
+------------------------------------------------------------
+App Name    : Apna Map
+Package     : com.apnamap.app
+Min Android : 5.0 (API 21) — works on almost all phones
+Target      : Android 14 (API 34)
+Version     : 1.0
+
+OFFLINE FEATURES:
+  ✅ Soin Murabba + Killa layers
+  ✅ Kotla Ahmad Murabba + Killa layers  
+  ✅ Kotla Bakhu Murabba + Killa layers
+  ✅ Chak selector dropdown
+  ✅ Murabba number zoom
+  ✅ GPS location pin
+  ✅ Zoom controls
+  ⚠️  Google Satellite background (needs internet)
+
+============================================================
